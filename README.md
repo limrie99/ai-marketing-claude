@@ -155,6 +155,8 @@ The full marketing audit scores websites across 6 dimensions:
 5. **Results are compiled** — into a scored, prioritized, actionable report
 6. **Output is saved** — as a Markdown file or professional PDF
 
+**[Read the full technical deep-dive →](HOW-IT-WORKS.md)**
+
 ---
 
 ## Use Cases
